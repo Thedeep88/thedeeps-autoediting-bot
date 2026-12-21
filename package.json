@@ -1,0 +1,12 @@
+{
+  "name": "thedeeps-autoediting-bot",
+  "version": "0.1.0",
+  "description": "Premium dark AI auto-editing studio for TheDeep's Gaming Content Studio. Action-peak lock, empty-travel removal, logo control, prioritized review, timed sync.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": ["mcp", "video-editing", "gaming", "shorts", "auto-edit", "thedeep"],
+  "bin": {
+    "thedeeps-autoediting-bot": "cli.mjs"
+  },
+  "files": ["cli.mjs", "mcp.mjs", "src/", "skills/"]
+}
